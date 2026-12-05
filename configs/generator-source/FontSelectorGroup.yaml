@@ -41,7 +41,7 @@ groups:
               class:          SpinCtrl
               field:          fPopupNotice
               name:          "Advance Notice"
-              size:           fwCtrlButton
+              size:           fsCtrlButton
               table:          settings
               validator:    { allow_empty: false, class: GenericValidator }
               value:          60
