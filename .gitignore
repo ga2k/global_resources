@@ -1,0 +1,3 @@
+# Derived from SNOMED CT-AU (AMT): licensed data, never in this public repository. Built before packaging by
+# MyCare's scripts/fetch-amt.py + scripts/build-medicines.py (see au_medicines.LICENSE.txt).
+lists/au_medicines.txt

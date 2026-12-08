@@ -1,0 +1,40 @@
+Terms of use for the medicines data in au_medicines.txt
+========================================================
+
+au_medicines.txt is derived from the Australian Medicines Terminology (AMT), part of the Australian National
+Terminology (SNOMED CT-AU), which includes the International Release of SNOMED CT. The release it was built from is
+named in the file's header and in Help > About.
+
+This material includes materials licensed from the Australian Digital Health Agency on condition that all users
+comply, with respect to those licensed materials, with the terms and conditions on which the Australian Digital
+Health Agency makes those licensed material available.
+
+The MIT licence that covers MyCare's software does NOT cover this data. Geoffrey Hoffmann (the Licensee) holds the
+Australian National Terminology Licence Agreement from the Australian Digital Health Agency and the SNOMED CT
+Affiliate License Agreement from SNOMED International, and grants you, the end user, a sublicence on these terms:
+
+1. You may use the data only to use MyCare, and only as far as that needs it.
+
+2. This sublicence gives you no greater rights to the data than the Licensee has under those agreements, and you may
+   not do anything with the data that the Licensee is not permitted to do under them.
+
+3. You may not sublicense, transfer, extract, copy for any other purpose or redistribute the data, or any substantial
+   part of it, except as part of an unmodified copy of MyCare. If you are yourself a licensee of the Australian Digital
+   Health Agency and an Affiliate of SNOMED International, you may sublicense further only on the same restrictions
+   as apply under your own agreements.
+
+4. This sublicence ends automatically when the Licensee's agreement with the Australian Digital Health Agency or with
+   SNOMED International ends. You may then apply directly to the Australian Digital Health Agency or to SNOMED
+   International, which may (but need not) let you go on using the data for a limited period, or undertake not to
+   stop you for a limited period.
+
+5. The Licensee may disclose these terms to the Australian Digital Health Agency, to SNOMED International, and to
+   anyone else either of them considers needs to know or is entitled by law to know.
+
+6. Use of SNOMED CT outside Australia and the other SNOMED International Member Territories may carry licence fees and
+   other conditions: see https://www.snomed.org.
+
+SNOMED and SNOMED CT are registered trademarks of SNOMED International.
+
+The data is provided as is, without warranty of any kind. It is for keeping your own records, not for making
+clinical decisions: always check medicine details against the label and with your pharmacist or prescriber.
