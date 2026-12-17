@@ -1,244 +1,244 @@
-Afghanistan|AF
-Albania|AL
-Algeria|DZ
-American Samoa|AS
-Andorra|AD
-Angola|AO
-Anguilla|AI
-Antarctica|AQ
-Antigua and Barbuda|AG
-Argentina|AR
-Armenia|AM
-Aruba|AW
-Australia|AU
-Austria|AT
-Azerbaijan|AZ
-Bahamas|BS
-Bahrain|BH
-Bangladesh|BD
-Barbados|BB
-Belarus|BY
-Belgium|BE
-Belize|BZ
-Benin|BJ
-Bermuda|BM
-Bhutan|BT
-Bolivia|BO
-Bonaire, Sint Eustatius, and Saba|BQ
-Bosnia and Herzegovina|BA
-Botswana|BW
-Bouvet Island|BV
-Brazil|BR
-British Indian Ocean Territory|IO
-Brunei Darussalam|BN
-Bulgaria|BG
-Burkina Faso|BF
-Burundi|BI
-Cambodia|KH
-Cameroon|CM
-Canada|CA
-Cape Verde|CV
-Cayman Islands|KY
-Central African Republic|CF
-Chad|TD
-Chile|CL
-China|CN
-Christmas Island|CX
-Cocos (Keeling) Islands|CC
-Colombia|CO
-Comoros|KM
-Congo (Brazzaville)|CG
-Congo (Kinshasa)|CD
-Cook Islands|CK
-Costa Rica|CR
-Côte d'Ivoire|CI
-Croatia|HR
-Cuba|CU
-Curaçao|CW
-Cyprus|CY
-Czech Republic (Czechia)|CZ
-Denmark|DK
-Djibouti|DJ
-Dominica|DM
-Dominican Republic|DO
-Ecuador|EC
-Egypt|EG
-El Salvador|SV
-Equatorial Guinea|GQ
-Eritrea|ER
-Estonia|EE
-Eswatini|SZ
-Ethiopia|ET
-Falkland Islands (Malvinas)|FK
-Faroe Islands|FO
-Fiji|FJ
-Finland|FI
-France|FR
-French Guiana|GF
-French Polynesia|PF
-French Southern Territories|TF
-Gabon|GA
-Gambia|GM
-Georgia|GE
-Germany|DE
-Ghana|GH
-Gibraltar|GI
-Greece|GR
-Greenland|GL
-Grenada|GD
-Guadeloupe|GP
-Guam|GU
-Guatemala|GT
-Guernsey|GG
-Guinea|GN
-Guinea-Bissau|GW
-Guyana|GY
-Haiti|HT
-Heard Island and McDonald Islands|HM
-Honduras|HN
-Hong Kong|HK
-Hungary|HU
-Iceland|IS
-India|IN
-Indonesia|ID
-Iran|IR
-Iraq|IQ
-Ireland|IE
-Isle of Man|IM
-Israel|IL
-Italy|IT
-Jamaica|JM
-Japan|JP
-Jersey|JE
-Jordan|JO
-Kazakhstan|KZ
-Kenya|KE
-Kiribati|KI
-Korea (North)|KP
-Korea (South)|KR
-Kuwait|KW
-Kyrgyzstan|KG
-Laos|LA
-Latvia|LV
-Lebanon|LB
-Lesotho|LS
-Liberia|LR
-Libya|LY
-Liechtenstein|LI
-Lithuania|LT
-Luxembourg|LU
-Macao|MO
-Madagascar|MG
-Malawi|MW
-Malaysia|MY
-Maldives|MV
-Mali|ML
-Malta|MT
-Marshall Islands|MH
-Martinique|MQ
-Mauritania|MR
-Mauritius|MU
-Mayotte|YT
-Mexico|MX
-Micronesia|FM
-Moldova|MD
-Monaco|MC
-Mongolia|MN
-Montenegro|ME
-Montserrat|MS
-Morocco|MA
-Mozambique|MZ
-Myanmar (Burma)|MM
-Namibia|NA
-Nauru|NR
-Nepal|NP
-Netherlands|NL
-New Caledonia|NC
-New Zealand|NZ
-Nicaragua|NI
-Niger|NE
-Nigeria|NG
-Niue|NU
-Norfolk Island|NF
-North Macedonia|MK
-Northern Mariana Islands|MP
-Norway|NO
-Oman|OM
-Pakistan|PK
-Palau|PW
-Palestine|PS
-Panama|PA
-Papua New Guinea|PG
-Paraguay|PY
-Peru|PE
-Philippines|PH
-Pitcairn Islands|PN
-Poland|PL
-Portugal|PT
-Puerto Rico|PR
-Qatar|QA
-Réunion|RE
-Romania|RO
-Russia|RU
-Rwanda|RW
-Saint Barthélemy|BL
-Saint Helena, Ascension and Tristan da Cunha|SH
-Saint Kitts and Nevis|KN
-Saint Lucia|LC
-Saint Martin (French part)|MF
-Saint Pierre and Miquelon|PM
-Saint Vincent and the Grenadines|VC
-Samoa|WS
-San Marino|SM
-São Tomé and Príncipe|ST
-Saudi Arabia|SA
-Senegal|SN
-Serbia|RS
-Seychelles|SC
-Sierra Leone|SL
-Singapore|SG
-Sint Maarten (Dutch part)|SX
-Slovakia|SK
-Slovenia|SI
-Solomon Islands|SB
-Somalia|SO
-South Africa|ZA
-South Georgia and the South Sandwich Islands|GS
-South Sudan|SS
-Spain|ES
-Sri Lanka|LK
-Sudan|SD
-Suriname|SR
-Svalbard and Jan Mayen|SJ
-Sweden|SE
-Switzerland|CH
-Syria|SY
-Taiwan|TW
-Tajikistan|TJ
-Tanzania|TZ
-Thailand|TH
-Timor-Leste|TL
-Togo|TG
-Tokelau|TK
-Tonga|TO
-Trinidad and Tobago|TT
-Tunisia|TN
-Turkey|TR
-Turkmenistan|TM
-Turks and Caicos Islands|TC
-Tuvalu|TV
-Uganda|UG
-Ukraine|UA
-United Arab Emirates|AE
-United Kingdom|GB
-United States|US
-Uruguay|UY
-Uzbekistan|UZ
-Vanuatu|VU
-Vatican City|VA
-Venezuela|VE
-Vietnam|VN
-Western Sahara|EH
-Yemen|YE
-Zambia|ZM
-Zimbabwe|ZW
+Afghanistan|AF|6
+Albania|AL|1
+Algeria|DZ|6
+American Samoa|AS|0
+Andorra|AD|1
+Angola|AO|1
+Anguilla|AI|1
+Antarctica|AQ|1
+Antigua and Barbuda|AG|0
+Argentina|AR|1
+Armenia|AM|1
+Aruba|AW|1
+Australia|AU|0
+Austria|AT|1
+Azerbaijan|AZ|1
+Bahamas|BS|0
+Bahrain|BH|6
+Bangladesh|BD|0
+Barbados|BB|1
+Belarus|BY|1
+Belgium|BE|1
+Belize|BZ|0
+Benin|BJ|1
+Bermuda|BM|0
+Bhutan|BT|0
+Bolivia|BO|1
+Bonaire, Sint Eustatius, and Saba|BQ|1
+Bosnia and Herzegovina|BA|1
+Botswana|BW|0
+Bouvet Island|BV|1
+Brazil|BR|0
+British Indian Ocean Territory|IO|1
+Brunei Darussalam|BN|1
+Bulgaria|BG|1
+Burkina Faso|BF|1
+Burundi|BI|1
+Cambodia|KH|0
+Cameroon|CM|1
+Canada|CA|0
+Cape Verde|CV|1
+Cayman Islands|KY|1
+Central African Republic|CF|1
+Chad|TD|1
+Chile|CL|1
+China|CN|0
+Christmas Island|CX|1
+Cocos (Keeling) Islands|CC|1
+Colombia|CO|0
+Comoros|KM|1
+Congo (Brazzaville)|CG|1
+Congo (Kinshasa)|CD|1
+Cook Islands|CK|1
+Costa Rica|CR|1
+Côte d'Ivoire|CI|1
+Croatia|HR|1
+Cuba|CU|1
+Curaçao|CW|1
+Cyprus|CY|1
+Czech Republic (Czechia)|CZ|1
+Denmark|DK|1
+Djibouti|DJ|1
+Dominica|DM|0
+Dominican Republic|DO|0
+Ecuador|EC|1
+Egypt|EG|6
+El Salvador|SV|0
+Equatorial Guinea|GQ|1
+Eritrea|ER|1
+Estonia|EE|1
+Eswatini|SZ|1
+Ethiopia|ET|0
+Falkland Islands (Malvinas)|FK|1
+Faroe Islands|FO|1
+Fiji|FJ|1
+Finland|FI|1
+France|FR|1
+French Guiana|GF|1
+French Polynesia|PF|1
+French Southern Territories|TF|1
+Gabon|GA|1
+Gambia|GM|1
+Georgia|GE|1
+Germany|DE|1
+Ghana|GH|1
+Gibraltar|GI|1
+Greece|GR|1
+Greenland|GL|1
+Grenada|GD|1
+Guadeloupe|GP|1
+Guam|GU|0
+Guatemala|GT|0
+Guernsey|GG|1
+Guinea|GN|1
+Guinea-Bissau|GW|1
+Guyana|GY|1
+Haiti|HT|1
+Heard Island and McDonald Islands|HM|1
+Honduras|HN|0
+Hong Kong|HK|0
+Hungary|HU|1
+Iceland|IS|1
+India|IN|0
+Indonesia|ID|0
+Iran|IR|6
+Iraq|IQ|6
+Ireland|IE|1
+Isle of Man|IM|1
+Israel|IL|0
+Italy|IT|1
+Jamaica|JM|0
+Japan|JP|0
+Jersey|JE|1
+Jordan|JO|6
+Kazakhstan|KZ|1
+Kenya|KE|0
+Kiribati|KI|1
+Korea (North)|KP|1
+Korea (South)|KR|0
+Kuwait|KW|6
+Kyrgyzstan|KG|1
+Laos|LA|0
+Latvia|LV|1
+Lebanon|LB|1
+Lesotho|LS|1
+Liberia|LR|1
+Libya|LY|6
+Liechtenstein|LI|1
+Lithuania|LT|1
+Luxembourg|LU|1
+Macao|MO|0
+Madagascar|MG|1
+Malawi|MW|1
+Malaysia|MY|1
+Maldives|MV|1
+Mali|ML|1
+Malta|MT|0
+Marshall Islands|MH|0
+Martinique|MQ|1
+Mauritania|MR|1
+Mauritius|MU|1
+Mayotte|YT|1
+Mexico|MX|0
+Micronesia|FM|1
+Moldova|MD|1
+Monaco|MC|1
+Mongolia|MN|1
+Montenegro|ME|1
+Montserrat|MS|1
+Morocco|MA|1
+Mozambique|MZ|0
+Myanmar (Burma)|MM|0
+Namibia|NA|1
+Nauru|NR|1
+Nepal|NP|0
+Netherlands|NL|1
+New Caledonia|NC|1
+New Zealand|NZ|1
+Nicaragua|NI|0
+Niger|NE|1
+Nigeria|NG|1
+Niue|NU|1
+Norfolk Island|NF|1
+North Macedonia|MK|1
+Northern Mariana Islands|MP|0
+Norway|NO|1
+Oman|OM|6
+Pakistan|PK|0
+Palau|PW|1
+Palestine|PS|1
+Panama|PA|0
+Papua New Guinea|PG|1
+Paraguay|PY|0
+Peru|PE|0
+Philippines|PH|0
+Pitcairn Islands|PN|1
+Poland|PL|1
+Portugal|PT|1
+Puerto Rico|PR|0
+Qatar|QA|6
+Réunion|RE|1
+Romania|RO|1
+Russia|RU|1
+Rwanda|RW|1
+Saint Barthélemy|BL|1
+Saint Helena, Ascension and Tristan da Cunha|SH|1
+Saint Kitts and Nevis|KN|1
+Saint Lucia|LC|1
+Saint Martin (French part)|MF|1
+Saint Pierre and Miquelon|PM|1
+Saint Vincent and the Grenadines|VC|1
+Samoa|WS|0
+San Marino|SM|1
+São Tomé and Príncipe|ST|1
+Saudi Arabia|SA|6
+Senegal|SN|1
+Serbia|RS|1
+Seychelles|SC|1
+Sierra Leone|SL|1
+Singapore|SG|0
+Sint Maarten (Dutch part)|SX|1
+Slovakia|SK|1
+Slovenia|SI|1
+Solomon Islands|SB|1
+Somalia|SO|1
+South Africa|ZA|0
+South Georgia and the South Sandwich Islands|GS|1
+South Sudan|SS|1
+Spain|ES|1
+Sri Lanka|LK|1
+Sudan|SD|6
+Suriname|SR|1
+Svalbard and Jan Mayen|SJ|1
+Sweden|SE|1
+Switzerland|CH|1
+Syria|SY|6
+Taiwan|TW|0
+Tajikistan|TJ|1
+Tanzania|TZ|1
+Thailand|TH|0
+Timor-Leste|TL|1
+Togo|TG|1
+Tokelau|TK|1
+Tonga|TO|1
+Trinidad and Tobago|TT|0
+Tunisia|TN|1
+Turkey|TR|1
+Turkmenistan|TM|1
+Turks and Caicos Islands|TC|1
+Tuvalu|TV|1
+Uganda|UG|1
+Ukraine|UA|1
+United Arab Emirates|AE|6
+United Kingdom|GB|1
+United States|US|0
+Uruguay|UY|1
+Uzbekistan|UZ|1
+Vanuatu|VU|1
+Vatican City|VA|1
+Venezuela|VE|0
+Vietnam|VN|1
+Western Sahara|EH|1
+Yemen|YE|6
+Zambia|ZM|1
+Zimbabwe|ZW|0
