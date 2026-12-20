@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="32" height="32"
      viewBox="0 0 16 16"
-     fill="none" stroke="white"
+     fill="none" stroke="black"
      stroke-width="1.5"
      stroke-linecap="round" stroke-linejoin="round">
     <rect x="0.75" y="0.75"
           width="14.5" height="14.5"
-          fill="Orange" stroke="Orange"
+          fill="orange" stroke="orange"
           rx="2" ry="2"
     />
     <path d="M3.875 4.75 V7.375 H6.5 M3.875 7.375 A4.125 4.125 0 1 1 4.85 10.75"/>
