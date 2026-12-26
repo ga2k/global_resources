@@ -1,0 +1,56 @@
+Name,Phone,Address Line 1,Address Line 2,City,State,Postcode
+Albany Health Campus,0898922222,Warden Avenue,,Albany,WA,6330
+Austin Hospital,0394965000,145 Studley Road,,Heidelberg,VIC,3084
+Ballarat Base Hospital,0353204000,1 Drummond Street North,,Ballarat,VIC,3350
+Bendigo Hospital,0354546000,100 Barnard Street,,Bendigo,VIC,3550
+Bunbury Regional Hospital,0897252777,South West Highway,,Bunbury,WA,6230
+Caboolture Hospital,0754338888,87-129 McKean Street,,Caboolture,QLD,4510
+Calvary Public Hospital Bruce,0262040000,Belconnen Way,,Bruce,ACT,2617
+Canberra Hospital,0251240000,Yamba Drive,,Garran,ACT,2605
+Fiona Stanley Hospital,0861522222,11 Robin Warren Drive,,Murdoch,WA,6150
+Flinders Medical Centre,0882045511,Flinders Drive,,Bedford Park,SA,5042
+Geraldton Hospital,0899562222,Shenton Street,,Geraldton,WA,6530
+Gold Coast University Hospital,1300744284,1 Hospital Boulevard,,Southport,QLD,4215
+Gosford Hospital,0243202111,Showground Road,,Gosford,NSW,2250
+Ipswich Hospital,0738101111,Chelmsford Avenue,,Ipswich,QLD,4305
+John Hunter Hospital,0249213000,Lookout Road,,New Lambton Heights,NSW,2305
+Launceston General Hospital,0367776777,274-280 Charles Street,,Launceston,TAS,7250
+Liverpool Hospital,0298283000,Elizabeth Street,,Liverpool,NSW,2170
+Logan Hospital,0732998899,Cnr Armstrong Road and Loganlea Road,,Meadowbrook,QLD,4131
+Mater Hospital Brisbane,0731638111,Raymond Terrace,,South Brisbane,QLD,4101
+Mersey Community Hospital,0364785500,Torquay Road,,Latrobe,TAS,7307
+Monash Medical Centre,0395946666,246 Clayton Road,,Clayton,VIC,3168
+Mount Gambier and Districts Health Service,0887230200,276-300 Wehl Street North,,Mount Gambier,SA,5290
+Nepean Hospital,0247342000,Derby Street,,Kingswood,NSW,2747
+North West Regional Hospital,0364396000,23 Brickport Road,,Burnie,TAS,7320
+Palmerston Regional Hospital,0879799200,Linco Road,,Palmerston,NT,0830
+Perth Children's Hospital,0864562222,15 Hospital Avenue,,Nedlands,WA,6009
+Prince of Wales Hospital,0293822222,346 Barker Street,,Randwick,NSW,2031
+Princess Alexandra Hospital,0731762111,199 Ipswich Road,,Woolloongabba,QLD,4102
+Queen Elizabeth II Jubilee Hospital,0731826111,Cnr Kessels Road and Troughton Road,,Coopers Plains,QLD,4108
+Queensland Children's Hospital,0730681111,501 Stanley Street,,South Brisbane,QLD,4101
+Redcliffe Hospital,0738837777,Anzac Avenue,,Redcliffe,QLD,4020
+Redland Hospital,0734883111,3 Weippin Street,,Cleveland,QLD,4163
+Riverland General Hospital,0885802400,10 Maddern Street,,Berri,SA,5343
+Royal Adelaide Hospital,0870740000,Port Road,,Adelaide,SA,5000
+Royal Brisbane and Women's Hospital,0736468111,Cnr Butterfield Street and Bowen Bridge Road,,Herston,QLD,4029
+Royal Children's Hospital Melbourne,0393455522,50 Flemington Road,,Parkville,VIC,3052
+Royal Darwin Hospital,0889228888,Rocklands Drive,,Tiwi,NT,0810
+Royal Hobart Hospital,0361668308,48 Liverpool Street,,Hobart,TAS,7000
+Royal North Shore Hospital,0299267111,Reserve Road,,St Leonards,NSW,2065
+Royal Perth Hospital,0892242244,Victoria Square,,Perth,WA,6000
+Royal Prince Alfred Hospital,0295156111,50 Missenden Road,,Camperdown,NSW,2050
+Sir Charles Gairdner Hospital,0864573333,Hospital Avenue,,Nedlands,WA,6009
+Sunshine Coast University Hospital,0752020000,6 Doherty Street,,Birtinya,QLD,4575
+The Alfred Hospital,0390762000,55 Commercial Road,,Melbourne,VIC,3004
+The Prince Charles Hospital,0731394000,627 Rode Road,,Chermside,QLD,4032
+The Queen Elizabeth Hospital,0882226000,28 Woodville Road,,Woodville,SA,5011
+The Royal Melbourne Hospital,0393427000,300 Grattan Street,,Parkville,VIC,3050
+Toowoomba Hospital,0746166000,Pechey Street,,Toowoomba,QLD,4350
+Townsville University Hospital,0744331111,100 Angus Smith Drive,,Douglas,QLD,4814
+University Hospital Geelong,0342150000,Bellerine Street,,Geelong,VIC,3220
+Wagga Wagga Base Hospital,0259431000,260-280 Edward Street,,Wagga Wagga,NSW,2650
+Westmead Hospital,0288905555,Cnr Hawkesbury Road and Darcy Road,,Westmead,NSW,2145
+Whyalla Hospital and Health Service,0886488300,20 Wood Terrace,,Whyalla,SA,5600
+Wollongong Hospital,0242225000,49 Loftus Street,,Wollongong,NSW,2500
+Women's and Children's Hospital,0881617000,72 King William Road,,North Adelaide,SA,5006
